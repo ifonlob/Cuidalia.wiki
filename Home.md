@@ -44,6 +44,6 @@ El fichaje, el checklist de tareas, el resumen para familiares, las notificacion
 
 ## Enlaces del proyecto
 
-- **Repositorio:* *https://github.com/ifonlob/Cuidalia 
+- **Repositorio:** https://github.com/ifonlob/Cuidalia 
 - **GitHub Projects:** https://github.com/users/ifonlob/projects/6
 - **Aplicación desplegada:** pendiente de despliegue
