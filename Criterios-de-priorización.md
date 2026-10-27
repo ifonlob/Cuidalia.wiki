@@ -42,4 +42,4 @@ Las dependencias concretas se añadirán también a los issues relacionados.
 
 ## 6. Alcance y cambios
 
-El MVP se considera terminado cuando se completa el recorrido de sustitución definido en `Planificación de Sprints`. Funciones como fichaje, checklist, resumen familiar, chat, SOS, notificaciones push, generación automática de cuadrantes y detección avanzada de patrones no deben desplazar el trabajo imprescindible. Si el equipo decide incorporar una mejora, deberá estimar su esfuerzo y revisar su efecto sobre el calendario.
+El MVP se considera terminado cuando se completa el recorrido de sustitución definido en `Planificación de Sprints`. Funciones como fichaje, checklist, resumen familiar, chat, SOS, notificaciones push, generación automática de cuadrantes y detección avanzada de patrones no deben desplazar el trabajo imprescindible.
