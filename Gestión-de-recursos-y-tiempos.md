@@ -117,4 +117,4 @@ La documentación económica final debe incluir el coste total de desarrollo, in
 
 ## 10. Actualización del tablero
 
-El Scrum Master comprobará que GitHub Projects está actualizado y que cada tarea planificada tiene estado, prioridad, responsable, estimación, categoría y sprint. Las fechas de los sprints deberán coincidir con la página [Planificación de Sprints](Planificacion-de-Sprints).
+El Scrum Master comprobará que GitHub Projects está actualizado y que cada tarea planificada tiene estado, prioridad, responsable, estimación, categoría y sprint. Las fechas de los sprints deberán coincidir con la página [Planificación de Sprints](Planificacion-de-sprints).
